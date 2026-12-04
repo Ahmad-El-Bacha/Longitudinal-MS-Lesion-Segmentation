@@ -39,9 +39,9 @@ An extension of Contribution 1 that establishes local correspondences between ba
 
 | Notebook | Description |
 |---|---|
-| Original_Model.ipynb | Original architecture with lesion-wise voting |
-| C1_and_C2.ipynb | Temporal change modeling with both inference strategies |
-| C3_and_C2.ipynb | Cross-time feature matching with both inference strategies |
+| Original_Mode_Githubl.ipynb | Original architecture with lesion-wise voting |
+| C1_and_C2_Github.ipynb | Temporal change modeling with both inference strategies |
+| C3_and_C2_Github.ipynb | Cross-time feature matching with both inference strategies |
 
 ## Experimental Results
 
