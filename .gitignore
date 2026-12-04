@@ -221,3 +221,32 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Medical imaging data
+*.nii
+*.nii.gz
+*.dcm
+
+# Trained model checkpoints
+*.pt
+*.pth
+*.ckpt
+
+# Private dataset information
+split_manifest.csv
+ms_lesion_private/
+private/
+data/
+
+# Generated experimental results
+results/
+checkpoints/
+visualizations/
+outputs/
+*.csv
+
+# Notebook temporary files
+.ipynb_checkpoints/
+
+# Local configuration
+.env
+.DS_Store
